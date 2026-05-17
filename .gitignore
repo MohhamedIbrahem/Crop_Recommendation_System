@@ -11,16 +11,13 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+ai_env/
 
 # Jupyter Notebook
-.ipynb_checkpoints
+.ipynb_checkpoints/
 
 # VS Code
 .vscode/
-
-# Model and Data Files (uncomment if you don't want to track large files)
-*.csv
-*.pkl
 
 # OS Generated
 .DS_Store
