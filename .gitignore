@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Model and Data Files (uncomment if you don't want to track large files)
+*.csv
+*.pkl
+
+# OS Generated
+.DS_Store
+Thumbs.db
+
+# Flask
+instance/
+.webassets-cache
